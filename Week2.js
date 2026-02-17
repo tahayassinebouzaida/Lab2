@@ -35,6 +35,11 @@ function App() {
       <p>Track: {student.track}</p>
 
       <p>{sayHello()}</p>
+  {/* The answers of the Step 8:
+  1/ I did understand how to define functions in a component and define variables (inside and outside the component)
+  2/ I'm still confused when it comes to submitting my work in GitHub
+  3/ I learned how to submit my work in the GitHub
+  */}
     </div>
   );
 }
